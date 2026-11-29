@@ -224,12 +224,11 @@
  },
  {
   "date": "2026-12-29",
-  "title": "5th Tuesday Service Activity",
-  "details": "YM/YW service. Food bank (Melisa L checking with Bro Montero and Lilly) or Purrfect Pals.",
-  "location": "Arlington Stake Center",
+  "title": "Sledding Activity",
+  "details": "Time and location TBD. (Replaces the 5th Tuesday service activity.)",
+  "location": "TBD",
   "type": "youth",
-  "start": "19:00",
-  "end": "20:00"
+  "allDay": true
  },
  {
   "date": "2026-12-31",

@@ -82,8 +82,15 @@
           label = "Lesson" + (who.length ? " · " + who.join(", ") : "");
         }
         if (e.host) label = (e.host === "TBD" ? "Host TBD" : e.host.replace(/ \(YW\)/g, "")) + " host · " + label;
+        var quorum = e.title === "YM Quorum Activities";
+        if (quorum) {
+          label = "YM Quorum Activities\n" + (e.details || "").split("\n").map(function (l) {
+            return l.replace(/^(Deacons|Teachers|Priests):/, function (m, q) { return q + ":"; });
+          }).join("\n");
+        }
         var c = el("div", "chip t-" + e.type, (e.allDay ? "" : fmtTime(e.start).replace(" ", "").toLowerCase() + " ") + label);
         c.title = e.title + " · " + when(e);
+        if (quorum) c.className += " chip-full";
         cell.appendChild(c);
       });
       grid.appendChild(cell);

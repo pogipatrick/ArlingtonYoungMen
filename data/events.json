@@ -123,20 +123,11 @@
  },
  {
   "date": "2026-12-15",
-  "title": "Teachers: Bowling at Angel of the Winds",
-  "details": "Teachers quorum bowling, with food. Meet at Carter's house at 5:30 PM.\nPlease text if you are or aren't able to go.",
-  "location": "Meet at Carter's house",
+  "title": "YM Quorum Activities",
+  "details": "Teachers: Bowling at Angel of the Winds, with food. Meet at Carter's house at 5:30 PM. Please text if you are or aren't able to go.\nDeacons: Game night or movie night, 7 PM.\nPriests: Quorum activity, 7 PM.",
+  "location": "See each quorum",
   "type": "ym",
   "start": "17:30",
-  "end": "20:00"
- },
- {
-  "date": "2026-12-15",
-  "title": "YM Quorums Only",
-  "details": "Each quorum plans its own activity.\nTeachers: bowling (see separate event).",
-  "location": "Arlington Stake Center",
-  "type": "ym",
-  "start": "19:00",
   "end": "20:00"
  },
  {

@@ -3,7 +3,8 @@
 The site is the calendar. GitHub Pages: https://pogipatrick.github.io/ArlingtonYoungMen/
 
 - `data/events.json`: every event (the source of truth). Fields: date, start/end (24h) or allDay (+ endDate), title, details, location, type (ym, youth, sunday, temple, stake, leaders).
-- The "This week" section is computed in the browser from events.json.
+- `data/birthdays.json`: each young man's birthday as month-day (`"birthday": "06-17"`), name (first name + last initial) and quorum. The site repeats these every year on the calendar and in "This week".
+- The "This week" section is computed in the browser from events.json and birthdays.json.
 
 ## Adding a flyer (Supplements section)
 

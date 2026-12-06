@@ -106,9 +106,24 @@
   document.getElementById("next").onclick = function () { view = new Date(view.getFullYear(), view.getMonth() + 1, 1); renderMonth(); };
 
   var now = new Date(); view = new Date(now.getFullYear(), now.getMonth(), 1);
-  fetch("data/events.json", { cache: "no-store" })
-    .then(function (r) { return r.json(); })
-    .then(function (data) { events = data.sort(function (a, b) { return (a.date + (a.start || "")).localeCompare(b.date + (b.start || "")); }); renderWeek(); renderLessons(); renderMonth(); })
+  // Birthdays repeat every year, so data/birthdays.json stores month-day only
+  // and we expand it into calendar events for a few years around today.
+  function birthdayEvents(list) {
+    var out = [], y0 = now.getFullYear();
+    for (var y = y0 - 1; y <= y0 + 3; y++) {
+      list.forEach(function (b) {
+        out.push({ date: y + "-" + b.birthday, allDay: true, type: "birthday",
+          title: "🎂 " + b.name + "'s birthday", details: b.quorum ? b.quorum + " quorum" : "" });
+      });
+    }
+    return out;
+  }
+
+  Promise.all([
+    fetch("data/events.json", { cache: "no-store" }).then(function (r) { return r.json(); }),
+    fetch("data/birthdays.json", { cache: "no-store" }).then(function (r) { return r.json(); }).catch(function () { return []; })
+  ])
+    .then(function (res) { var data = res[0].concat(birthdayEvents(res[1])); events = data.sort(function (a, b) { return (a.date + (a.start || "")).localeCompare(b.date + (b.start || "")); }); renderWeek(); renderLessons(); renderMonth(); })
     .catch(function () { document.getElementById("week-range").textContent = "Couldn't load the calendar. Please refresh."; });
 
   fetch("data/supplements.json", { cache: "no-store" })

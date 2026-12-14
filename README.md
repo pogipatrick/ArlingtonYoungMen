@@ -3,6 +3,7 @@
 The site is the calendar. GitHub Pages: https://pogipatrick.github.io/ArlingtonYoungMen/
 
 - `data/events.json`: every event (the source of truth). Fields: date, start/end (24h) or allDay (+ endDate), title, details, location, type (ym, youth, sunday, temple, stake, leaders).
+- Tuesday YM activities are 7 to 8 PM. Keep `start`/`end` at 19:00/20:00 for them (or leave them out, and the site fills in 7 to 8 PM). If one quorum meets earlier, say so in that quorum's line of `details`; don't move the whole night's start time. Only change start/end when the whole activity is at a different time.
 - `data/birthdays.json`: each young man's birthday as month-day (`"birthday": "06-17"`), name (first name + last initial) and quorum. The site repeats these every year on the calendar and in "This week".
 - The "This week" section is computed in the browser from events.json and birthdays.json.
 

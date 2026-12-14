@@ -9,6 +9,10 @@
   function addDays(d, n) { var x = new Date(d); x.setDate(x.getDate() + n); return x; }
   function fmtTime(t) { if (!t) return ""; var h = +t.slice(0, 2), m = t.slice(3); return (h % 12 || 12) + (m === "00" ? "" : ":" + m) + (h < 12 || h >= 24 ? " AM" : " PM"); }
   function when(e) { return e.allDay ? (e.endDate ? "Through " + MONTHS[parse(e.endDate).getMonth()].slice(0,3) + " " + parse(e.endDate).getDate() : "All day") : fmtTime(e.start) + (e.end ? " to " + (e.endDate && e.endDate !== e.date ? MONTHS[parse(e.endDate).getMonth()].slice(0,3) + " " + parse(e.endDate).getDate() + ", " : "") + fmtTime(e.end) : ""); }
+  // Tuesday YM activities are 7 to 8 PM unless an event gives its own start/end.
+  function tuesdayDefault(e) {
+    if (e.type === "ym" && !e.allDay && !e.start && parse(e.date).getDay() === 2) { e.start = "19:00"; e.end = e.end || "20:00"; }
+  }
   function el(tag, cls, text) { var x = document.createElement(tag); if (cls) x.className = cls; if (text != null) x.textContent = text; return x; }
   function onDay(k) { return events.filter(function (e) { return e.date <= k && (e.endDate || e.date) >= k; }); }
 
@@ -123,7 +127,7 @@
     fetch("data/events.json", { cache: "no-store" }).then(function (r) { return r.json(); }),
     fetch("data/birthdays.json", { cache: "no-store" }).then(function (r) { return r.json(); }).catch(function () { return []; })
   ])
-    .then(function (res) { var data = res[0].concat(birthdayEvents(res[1])); events = data.sort(function (a, b) { return (a.date + (a.start || "")).localeCompare(b.date + (b.start || "")); }); renderWeek(); renderLessons(); renderMonth(); })
+    .then(function (res) { res[0].forEach(tuesdayDefault); var data = res[0].concat(birthdayEvents(res[1])); events = data.sort(function (a, b) { return (a.date + (a.start || "")).localeCompare(b.date + (b.start || "")); }); renderWeek(); renderLessons(); renderMonth(); })
     .catch(function () { document.getElementById("week-range").textContent = "Couldn't load the calendar. Please refresh."; });
 
   fetch("data/supplements.json", { cache: "no-store" })

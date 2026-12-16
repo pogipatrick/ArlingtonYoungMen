@@ -279,7 +279,7 @@
  {
   "date": "2027-01-19",
   "title": "YM Quorum Activities",
-  "details": "Deacons:\nTeachers:\nPriests:",
+  "details": "Deacons:\nTeachers:\nPriests: Backpacking prep (make MRE meals).",
   "location": "Arlington Stake Center",
   "type": "ym",
   "start": "19:00",
@@ -350,7 +350,7 @@
  {
   "date": "2027-01-26",
   "title": "YM Quorum Activities",
-  "details": "Deacons:\nTeachers:\nPriests:",
+  "details": "Deacons:\nTeachers:\nPriests: Snow camp prep.",
   "location": "Arlington Stake Center",
   "type": "ym",
   "start": "19:00",
@@ -375,6 +375,15 @@
   "start": "19:00",
   "end": "20:00",
   "host": "Teachers"
+ },
+ {
+  "date": "2027-02-05",
+  "endDate": "2027-02-06",
+  "allDay": true,
+  "title": "Priests Snow Camping at Gee Point",
+  "details": "Priests quorum overnight snow camp, Fri Feb 5 to Sat Feb 6. Prep night is Tue Jan 26.",
+  "location": "Gee Point",
+  "type": "ym"
  },
  {
   "date": "2027-02-06",
@@ -416,7 +425,7 @@
  {
   "date": "2027-02-16",
   "title": "YM Quorum Activities",
-  "details": "Deacons:\nTeachers:\nPriests:",
+  "details": "Deacons:\nTeachers:\nPriests: Sequoia fuel tank replacement.",
   "location": "Arlington Stake Center",
   "type": "ym",
   "start": "19:00",
@@ -450,7 +459,7 @@
  {
   "date": "2027-02-23",
   "title": "YM Quorum Activities",
-  "details": "Deacons:\nTeachers:\nPriests:",
+  "details": "Deacons:\nTeachers:\nPriests: Finish the Sequoia, or video games at Ethan's with pizza and dessert (ice cream).",
   "location": "Arlington Stake Center",
   "type": "ym",
   "start": "19:00",
@@ -558,7 +567,7 @@
  {
   "date": "2027-03-16",
   "title": "YM Quorum Activities",
-  "details": "Deacons:\nTeachers:\nPriests:",
+  "details": "Deacons:\nTeachers:\nPriests: Fishing prep: tackle and fly fishing instruction.",
   "location": "Arlington Stake Center",
   "type": "ym",
   "start": "19:00",
@@ -584,7 +593,7 @@
  {
   "date": "2027-03-23",
   "title": "YM Quorum Activities",
-  "details": "Deacons:\nTeachers:\nPriests:",
+  "details": "Deacons:\nTeachers:\nPriests: Amazon tour (Wyatt Skinner).",
   "location": "Arlington Stake Center",
   "type": "ym",
   "start": "19:00",
@@ -725,7 +734,7 @@
  {
   "date": "2027-04-20",
   "title": "YM Quorum Activities",
-  "details": "Deacons:\nTeachers:\nPriests:",
+  "details": "Deacons:\nTeachers:\nPriests: Fishing.",
   "location": "Arlington Stake Center",
   "type": "ym",
   "start": "19:00",
@@ -787,7 +796,7 @@
  {
   "date": "2027-04-27",
   "title": "YM Quorum Activities",
-  "details": "Deacons:\nTeachers:\nPriests:",
+  "details": "Deacons:\nTeachers:\nPriests: Careers in Medicine: what it takes to be a doctor.",
   "location": "Arlington Stake Center",
   "type": "ym",
   "start": "19:00",
@@ -869,7 +878,7 @@
  {
   "date": "2027-05-18",
   "title": "YM Quorum Activities",
-  "details": "Deacons:\nTeachers:\nPriests:",
+  "details": "Deacons:\nTeachers:\nPriests: High school and college sports, and scholarships (Michael).",
   "location": "Arlington Stake Center",
   "type": "ym",
   "start": "19:00",
@@ -931,7 +940,7 @@
  {
   "date": "2027-05-25",
   "title": "YM Quorum Activities",
-  "details": "Deacons:\nTeachers:\nPriests:",
+  "details": "Deacons:\nTeachers:\nPriests: Dallin/Ethan special (golfing at Angel of the Winds?).",
   "location": "Arlington Stake Center",
   "type": "ym",
   "start": "19:00",
@@ -997,7 +1006,7 @@
  {
   "date": "2027-06-15",
   "title": "YM Quorum Activities",
-  "details": "Deacons:\nTeachers:\nPriests:",
+  "details": "Deacons:\nTeachers:\nPriests: Bass fishing.",
   "location": "Arlington Stake Center",
   "type": "ym",
   "start": "19:00",

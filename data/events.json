@@ -222,15 +222,6 @@
   "host": "Builders of Faith (YW)"
  },
  {
-  "date": "2027-01-08",
-  "title": "Youth Temple Trip",
-  "details": "8 PM session (the only time available that day).",
-  "location": "Arlington Stake Center",
-  "type": "temple",
-  "start": "20:00",
-  "end": "22:00"
- },
- {
   "date": "2027-01-10",
   "title": "Sunday Quorum Lesson: Learn more about the plan of salvation",
   "details": "Deacons teaching: Benjamin L.\nTeachers & Priests: to be assigned\nLesson: https://www.churchofjesuschrist.org/study/ftsoy/2027/01/fsy-lessons/02-second-sunday?lang=eng",
@@ -265,6 +256,15 @@
   "location": "",
   "type": "stake",
   "allDay": true
+ },
+ {
+  "date": "2027-01-16",
+  "title": "Youth Temple Trip",
+  "details": "8 PM session.",
+  "location": "Arlington Stake Center",
+  "type": "temple",
+  "start": "20:00",
+  "end": "22:00"
  },
  {
   "date": "2027-01-17",

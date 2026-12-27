@@ -187,10 +187,10 @@
  {
   "date": "2026-12-29",
   "title": "Sledding Activity",
-  "details": "Time TBD. (Replaces the 5th Tuesday service activity.)",
-  "location": "Stevens Pass",
+  "details": "Replaces the 5th Tuesday service activity.",
+  "location": "Stevens Pass (exact location TBD)",
   "type": "youth",
-  "allDay": true
+  "start": "11:00"
  },
  {
   "date": "2026-12-31",
